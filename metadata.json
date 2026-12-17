@@ -1,0 +1,6 @@
+{
+  "name": "SeaEnglish: AI Voice Speaking & Pronunciation Coach",
+  "description": "A voice-first English speaking and pronunciation coach app where Kyle speaks out loud and checks every word you say with letter-level red/green diff analysis and unlimited words.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
